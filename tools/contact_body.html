@@ -1,0 +1,118 @@
+<section class="page-hero contact-hero">
+  <div class="wrap contact-hero-grid">
+    <div class="reveal">
+      <span class="badge"><i></i> Founding Families list is open!</span>
+      <h1>Got Questions? Let’s <em class="wiggle">Flip Into Action!</em></h1>
+      <p class="lead">Tell us a little about your gymnast and our friendly team will spring back to you fast. Ready to start your awesome gymnastics journey? Reach out today. Yay! 🎉</p>
+      <ul class="perks">
+        <li><span>📍</span>Be first to hear our Mercer County area location</li>
+        <li><span>🗓️</span>Get class schedules &amp; registration news early</li>
+        <li><span>💜</span>Unlock exclusive Founding Families opportunities</li>
+      </ul>
+    </div>
+    <div class="contact-photo reveal">
+      <img src="/img/gen/contact-celebrate.jpg" alt="A delighted young gymnast jumps with arms up while her mom claps">
+      <span class="sticker s1">This is gonna<br>be SO fun!</span>
+      <span class="sticker s2">🤸 Takes 2 minutes</span>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0" id="interest-form">
+  <div class="wrap form-layout">
+    <div class="form-card reveal" id="form-card">
+      <form id="jam-form" novalidate>
+        <div class="progress" aria-hidden="true"><div class="progress-bar"><span id="prog"></span></div><p id="prog-msg">Let’s get started! 🤸</p></div>
+
+        <fieldset class="step">
+          <legend><span class="num">1</span> Tell us about your superstar ⭐</legend>
+          <div class="row">
+            <label class="field"><span>Your gymnast’s first name</span><input name="child" type="text" placeholder="e.g. Ava" autocomplete="off"></label>
+          </div>
+          <div class="field"><span>How old are they?</span>
+            <div class="chips" data-name="age" data-single>
+              <button type="button" data-v="Walking – 2">Walking–2</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10-12">10–12</button><button type="button" data-v="Teen">Teen</button><button type="button" data-v="Adult">Adult</button>
+            </div>
+          </div>
+          <p class="tip" id="age-tip" hidden></p>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="num">2</span> Pick the fun! 🎉</legend>
+          <div class="field"><span>Which class sounds fun? <em>(pick as many as you like)</em></span>
+            <div class="prog-pick chips" data-name="program">
+              <button type="button" data-v="Walkers"><i>👣</i><b>Walkers</b><small>Walking–3.5 · with a grown-up</small></button>
+              <button type="button" data-v="Frogs"><i>🐸</i><b>Frogs</b><small>Ages 3.5–4</small></button>
+              <button type="button" data-v="Tigers"><i>🐯</i><b>Tigers</b><small>Ages 4–5</small></button>
+              <button type="button" data-v="Sharks"><i>🦈</i><b>Sharks</b><small>Ages 5–6</small></button>
+              <button type="button" data-v="School-Age"><i>⭐</i><b>School-Age</b><small>Ages 6+ · Levels 1–3</small></button>
+              <button type="button" data-v="JAMP"><i>💜</i><b>JAMP</b><small>Adaptive · all ages &amp; abilities</small></button>
+              <button type="button" data-v="Help me choose"><i>🤔</i><b>Help me choose!</b><small>We’ll find the perfect fit</small></button>
+            </div>
+          </div>
+          <div class="field"><span>What are they most excited to try?</span>
+            <div class="chips" data-name="excited">
+              <button type="button" data-v="Cartwheels">🤸 Cartwheels</button><button type="button" data-v="Handstands">🙃 Handstands</button><button type="button" data-v="Balance beam">🪵 Balance beam</button><button type="button" data-v="Bars">💪 Bars</button><button type="button" data-v="Vault">🚀 Vault</button><button type="button" data-v="Rolls & jumps">🌀 Rolls &amp; jumps</button><button type="button" data-v="Obstacle courses">🧗 Obstacle courses</button><button type="button" data-v="Making friends">👯 Making friends</button><button type="button" data-v="Everything!">✨ EVERYTHING!</button>
+            </div>
+          </div>
+          <div class="field"><span>Best days &amp; times for you <b class="req">*</b></span>
+            <div class="chips" data-name="days" data-required>
+              <button type="button" data-v="Weekday mornings">☀️ Weekday mornings</button><button type="button" data-v="Weekday afternoons">🌤️ Weekday afternoons</button><button type="button" data-v="Weekday evenings">🌙 Weekday evenings</button><button type="button" data-v="Saturdays">🎈 Saturdays</button><button type="button" data-v="Sundays">🧁 Sundays</button><button type="button" data-v="Flexible">🙌 We’re flexible!</button>
+            </div>
+            <small class="err" data-for="days">Pick at least one so we can plan classes around you!</small>
+          </div>
+        </fieldset>
+
+        <fieldset class="step">
+          <legend><span class="num">3</span> Where should we send the good news? 💌</legend>
+          <div class="row two">
+            <label class="field"><span>Your name (parent / guardian) <b class="req">*</b></span><input name="parent" type="text" autocomplete="name" placeholder="First &amp; last name" required><small class="err">We’d love to know who we’re talking to!</small></label>
+            <label class="field"><span>Town you live in</span><input name="town" type="text" autocomplete="address-level2" placeholder="e.g. Hamilton"></label>
+          </div>
+          <div class="row two">
+            <label class="field"><span>Email <b class="req">*</b></span><input name="email" type="email" autocomplete="email" placeholder="you@example.com" required><small class="err">We need a real email to send the fun stuff!</small></label>
+            <label class="field"><span>Phone <b class="req">*</b></span><input name="phone" type="tel" autocomplete="tel" placeholder="(555) 555-5555" required><small class="err">Add a phone number in case it’s easier to chat!</small></label>
+          </div>
+          <label class="field"><span>Anything else Coach Jess should know?</span><textarea name="message" rows="4" placeholder="Their favorite move, any support needs, questions for us…"></textarea></label>
+          <label class="check"><input type="checkbox" name="news" checked><span>Yes! Sign me up for news and updates 💚</span></label>
+        </fieldset>
+
+        <div class="submit-row">
+          <button class="btn btn-bright big" type="submit">Send it! Let’s get jamming 🎉</button>
+          <p class="fine">Completing this form does not guarantee enrollment or reserve a class spot.</p>
+        </div>
+      </form>
+
+      <div class="success" id="success" hidden tabindex="-1">
+        <div class="burst">🎉</div>
+        <h2 id="yay">Woohoo! We can’t wait to meet your gymnast!</h2>
+        <p class="lead" style="margin:0 auto 1.4rem">Coach Jess will spring back to you with location news, class schedules, registration info and Founding Families opportunities.</p>
+        <div class="recap" id="recap"></div>
+        <ol class="next">
+          <li><span>1</span><b>We say hi</b><small>A friendly hello from Coach Jess</small></li>
+          <li><span>2</span><b>You hear first</b><small>Location &amp; schedule news</small></li>
+          <li><span>3</span><b>Let’s get jamming!</b><small>Registration &amp; Founding Families perks</small></li>
+        </ol>
+        <div class="demo-note"><b>Demo preview:</b> this form isn’t connected yet, so nothing was sent. On the finished site it would go straight into Coach Jess’s Founding Families list.</div>
+        <div class="success-actions">
+          <a class="btn btn-primary" id="mailto" href="mailto:{EMAIL}">💌 Email this to Coach Jess</a>
+          <a class="btn btn-ghost" href="{FORM}" target="_blank" rel="noopener">Open the current interest form ↗</a>
+          <button class="btn btn-ghost" type="button" id="again">+ Add another gymnast</button>
+        </div>
+      </div>
+    </div>
+
+    <aside class="contact-side">
+      <div class="side-card reveal">
+        <h3>Say hi anytime 👋</h3>
+        <a class="cline" href="mailto:{EMAIL}"><span>✉️</span><span><small>Email</small>{EMAIL}</span></a>
+        <a class="cline" href="{TEL}"><span>📞</span><span><small>Call or text</small>{PHONE}</span></a>
+        <div class="cline"><span>📍</span><span><small>Location</small>Coming soon · Mercer County area</span></div>
+        <div class="foot-social" style="margin-top:1.2rem"><a class="ig" href="{IG}" target="_blank" rel="noopener" aria-label="Instagram">{IG_SVG}</a><a class="fb" href="{FB}" target="_blank" rel="noopener" aria-label="Facebook">{FB_SVG}</a></div>
+      </div>
+      <div class="side-card photo reveal"><img src="/img/real/contact-art.jpg" alt="A vintage leather pommel horse with a block of chalk in a sunny gym"><p>See you on the mats! 💚💜</p></div>
+      <div class="side-card reveal"><h3>Prefer Google Forms?</h3><p class="fine" style="margin-bottom:1rem">Jump straight onto our Founding Families interest list.</p><a class="btn btn-ghost" href="{FORM}" target="_blank" rel="noopener">Open interest list ↗</a></div>
+    </aside>
+  </div>
+</section>
+<canvas id="confetti" aria-hidden="true"></canvas>
