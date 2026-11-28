@@ -164,7 +164,17 @@ a.card:hover .card-img img{transform:scale(1.05)}
 .fact.money small{color:var(--sky)}
 .levels{display:grid;gap:1rem;margin:1.4rem 0}
 .level{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.1rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1rem;align-items:start}
-.level .ico{font-size:1.6rem;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(127,232,255,.35)}
+.level .ico{font-size:1.6rem;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(127,232,255,.35);flex:none;overflow:hidden}
+.level .ico.ico-stars{padding:8px;box-sizing:border-box}
+.level .ico.ico-stars img{display:block;width:auto;height:34px;object-fit:contain;max-width:100%}
+.level .ico.ico-stars-2,.level .ico.ico-stars-3{width:auto;min-width:52px;border-radius:999px;padding:8px 10px}
+.level .ico.ico-stars-2 img{height:30px}
+.level .ico.ico-stars-3 img{height:28px;padding:0 2px}
+@media (max-width:480px){
+  .level .ico.ico-stars-2 img{height:26px}
+  .level .ico.ico-stars-3 img{height:24px}
+  .level{gap:.75rem;padding:1rem 1rem}
+}
 .level h4{font-family:var(--sans);font-weight:700;font-size:1.05rem;margin:.1rem 0 .3rem}
 .level p{margin:0;font-size:.97rem;color:var(--muted)}
 .quote-line{font-family:var(--serif);font-size:1.25rem;color:var(--purple);margin-top:1.4rem}
